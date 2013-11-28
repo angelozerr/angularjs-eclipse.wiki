@@ -7,3 +7,5 @@
 # Typing
 
 ## Auto close EL
+
+# Validation
