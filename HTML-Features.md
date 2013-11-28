@@ -1,5 +1,3 @@
-# HTML Features
-
 # Syntax Coloring
 
 # Completions
