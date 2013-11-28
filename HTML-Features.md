@@ -12,6 +12,10 @@ Completion for directive name :
 
 ![Completion for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveAttrName.png)
 
+# Hover 
+
+![Hover for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngulaHoverDirectiveAttrName.png)
+
 # Typing
 
 ## Auto close EL
