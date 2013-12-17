@@ -4,15 +4,27 @@ Highlight AngularJS directive and EL:
 
 ![HTML Syntax Coloring](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularEditorSyntaxColoring.png)
 
-# Completions
+# Directives management
 
-## Attribute names
+## Completions
 
 Completion for directive name : 
 
 ![Completion for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveAttrName.png)
 
-# Hover 
+## Hover 
+
+![Hover for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngulaHoverDirectiveAttrName.png)
+
+# Module management
+
+## Completions
+
+Completion for directive name : 
+
+![Completion for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveAttrName.png)
+
+## Hover 
 
 ![Hover for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngulaHoverDirectiveAttrName.png)
 
