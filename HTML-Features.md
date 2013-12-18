@@ -57,3 +57,15 @@ Completion for modules (declared in an external JS) :
 ![Auto Close EL](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularAutoCloseEL2.png)
 
 # Validation
+
+Imagine you have this valid HTML Angular file (module and controller exists) : 
+
+![Validation OK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidationOK.png)
+
+If you fill ng-app with bad module, you will see this validation error : 
+
+![Validation error with module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidationModuleNOK.png)
+
+If you fill ng-app with existing module, but a controller which doesn't exists, you will see this validation error : 
+
+![Validation error with controller](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidationControllerNOK.png)
