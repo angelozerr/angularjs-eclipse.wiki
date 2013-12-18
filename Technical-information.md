@@ -8,7 +8,7 @@ Here some technical information about AngularJS Eclipse :
 * a new content type "org.eclipse.angularjs.core.angularsource" was created and linked to this AngularTokenizer.jflex. This content type is applied to html file only if project has "org.eclipse.angularjs.core.AngularNature" nature.
 * the AngularJS HTML editor extends the WTP HTML Editor with WTP extensions point "org.eclipse.wst.sse.ui.editorConfiguration" for completion, hover, etc
 
-AngularTokenizer is a good idea to highlight {{}} epression and manage completion, etc, but JSP editor doesn't benefit with Angular feature (see [issue 2](https://github.com/angelozerr/angularjs-eclipse/issues/2)). We need to rewrit ethe JSP lexer to add {{}} expression token.
+AngularTokenizer is a good idea to highlight {{}} epression and manage completion, etc, but JSP editor doesn't benefit with Angular feature (see [issue 2](https://github.com/angelozerr/angularjs-eclipse/issues/2)). We need to rewrite the JSP lexer to add {{}} expression token.
 
 # JS Features
 
