@@ -18,5 +18,5 @@ ecma5, jquery...
  * [tern.java](https://github.com/angelozerr/tern.java) gives you the capability to execute tern in Java context. It provides several implementation :
   * with Rhino, but it's bad idea to use it for big Javascript file (slow and out of memory problem).
   * with node.js. this implementation starts tern with node.js process and call it with an HTTP client. It's the prefered mean to use Tern in Java.
- * to avoid installing node.js, tern.java provides some embed node.js plugins.
+ * to avoid installing node.js, tern.java provides for each OS, an embed node.js executable hosted in Eclipse plugins.
 
