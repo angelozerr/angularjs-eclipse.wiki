@@ -20,3 +20,6 @@ ecma5, jquery...
   * with node.js. this implementation starts tern with node.js process and call it with an HTTP client. It's the prefered mean to use Tern in Java.
  * to avoid installing node.js, tern.java provides for each OS, an embed node.js executable hosted in Eclipse plugins.
 
+# JSDT extension
+
+[tern.java](https://github.com/angelozerr/tern.java) provides an extension to add tern completion in their Javascript Editor. See [Tern Eclipse IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)
