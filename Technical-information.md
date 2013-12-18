@@ -14,5 +14,5 @@ AngularTokenizer is a good idea to highlight {{}} epression and manage completio
 
  * to manage completion in HTML editor, [tern](http://ternjs.net/) which is is a stand-alone code-analysis engine for JavaScrip, is used. As it is written in Javacsript, AngularJS Eclipse uses [tern.java](https://github.com/angelozerr/tern.java).
  * [tern.java](https://github.com/angelozerr/tern.java) gives you the capability to execute tern in Java context. It provides several implementation :
- ** with Rhino
- ** with node.js
+  * with Rhino
+  * with node.js
