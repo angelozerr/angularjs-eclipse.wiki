@@ -10,9 +10,13 @@ Here some technical information about AngularJS Eclipse :
 
 AngularTokenizer is a good idea to highlight {{}} epression and manage completion, etc, but JSP editor doesn't benefit with Angular feature (see [issue 2](https://github.com/angelozerr/angularjs-eclipse/issues/2)). We need to rewrit ethe JSP lexer to add {{}} expression token.
 
-# JS features
+# JS Features
 
- * to manage completion in HTML editor, [tern](http://ternjs.net/) which is is a stand-alone code-analysis engine for JavaScrip, is used. As it is written in Javacsript, AngularJS Eclipse uses [tern.java](https://github.com/angelozerr/tern.java).
+ * to manage completion in HTML editor, [tern](http://ternjs.net/) which is is a stand-alone code-analysis engine for JavaScript , is used. tern gives several support (call plugins and defs) like AngularJS, require, 
+ecma5, jquery...
+ * As tern is written in Javacsript, AngularJS Eclipse uses [tern.java]https://github.com/angelozerr/tern.java).
  * [tern.java](https://github.com/angelozerr/tern.java) gives you the capability to execute tern in Java context. It provides several implementation :
-  * with Rhino
-  * with node.js
+  * with Rhino, but it's bad idea to use it for big Javascript file (slow and out of memory problem).
+  * with node.js. this implementation starts tern with node.js process and call it with an HTTP client. It's the prefered mean to use Tern in Java.
+ * to avoid installing node.js, tern.java provides some embed node.js plugins.
+
