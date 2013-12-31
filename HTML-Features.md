@@ -48,6 +48,14 @@ Completion for modules (declared in an external JS) :
 
 ![Hyperlink for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHyperlinkController.png)
 
+# Angular Expression management
+
+## Completions
+
+Completion for angular expression : 
+
+![Completion for expression](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionExpressionFn.png)
+
 # Typing
 
 ## Auto close EL
