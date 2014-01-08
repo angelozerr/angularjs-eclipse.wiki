@@ -36,7 +36,7 @@ Completion for modules (declared in an external JS) :
 
 ## Completions
 
-Completion for modules (declared in an external JS) : 
+Completion for controllers (declared in an external JS) : 
 
 ![Completion for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionController.png)
 
