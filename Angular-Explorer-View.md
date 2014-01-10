@@ -34,9 +34,9 @@ If you try to open completion inside angular expression in HTML Template (like h
 
 ![Controller Link 1](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink1.png)
 
-Indeed, a HTML Template file doesn't include some scripts (with script elements) and doesn't define a controller in the HTML page (with ngController directive attribute name) : completion doesn't know which controller to use to retrieve model from the $scope of the controller.
+Indeed, an HTML Template file doesn't include some scripts (with script elements) and doesn't define a controller in the HTML page (with ngController directive attribute name) : completion doesn't know which controller to use to retrieve model from the $scope of the controller.
 
-To resolve this problem, you can link the HTML file to a controller with "Link to Controller" menu action from teh "Angular Explorer" view : 
+To resolve this problem, you can link the HTML file to a controller with "Link to Controller" menu action from the "Angular Explorer" view : 
 
 ![Controller Link 2](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink2.png)
 
