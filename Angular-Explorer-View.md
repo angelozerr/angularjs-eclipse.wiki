@@ -32,11 +32,13 @@ The "Go To Definition" contextual menu gives the capability to open the JS edito
 
 ## HTML Template (Link/Unlink)
 
-No completion :
+If you try to open completion for angualar expression in HTML Template 'like https://github.com/angular/angular-phonecat/tree/master/app/partials), you will notice that completion doesn't work:
 
 ![Controller Link 1](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink1.png)
 
-To resolve this problem, you can link teh HTML file to a controller with "Link to controller" menu action: 
+Indeed the HTML Template doesn't include some scripts and doesn't set a controller in the HTML page. SO completion doesn't know which controller to use to retrieve model from the $scope of the controller.
+
+To resolve this problem, you can link the HTML file to a controller with "Link to controller" menu action: 
 
 ![Controller Link 2](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink2.png)
 
