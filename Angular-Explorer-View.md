@@ -22,4 +22,12 @@ Script path is configurated in the Tern Project properties
 
 ![Open Angular Explorer view](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLOpenAngularExplorerView.png)
 
+# Use the Angular Explorer view?
 
+## Go To Definition
+
+The "Go To Definition" contextual menu gives te capability to open the JS editor and select the module, controller selected (you can do that too with double click) :
+
+![Go To Definition](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerGoToDefinition.png)
+
+## HTML Template (Link/Unlink)
