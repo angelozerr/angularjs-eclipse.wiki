@@ -26,8 +26,21 @@ Script path is configurated in the Tern Project properties
 
 ## Go To Definition
 
-The "Go To Definition" contextual menu gives te capability to open the JS editor and select the module, controller selected (you can do that too with double click) :
+The "Go To Definition" contextual menu gives the capability to open the JS editor and select the module, controller selected (you can do that too with double click) :
 
 ![Go To Definition](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerGoToDefinition.png)
 
 ## HTML Template (Link/Unlink)
+
+No completion :
+
+![Controller Link 1](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink1.png)
+
+To resolve this problem, you can link teh HTML file to a controller with "Link to controller" menu action: 
+
+![Controller Link 2](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink2.png)
+
+If you reopen completion, you will see completion : 
+
+![Controller Link 3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink3.png)
+
