@@ -18,6 +18,8 @@ Completion for directive name :
 
 # Module management
 
+For Module management, you need [configure tern server](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js).
+
 ## Completions
 
 Completion for modules (declared in an external JS) : 
