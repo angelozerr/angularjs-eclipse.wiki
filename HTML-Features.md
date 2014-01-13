@@ -18,7 +18,7 @@ Completion for directive name :
 
 # Module management
 
-For Module management, you need [configure tern server](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js).
+For module management, you need to [configure tern server](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js).
 
 ## Completions
 
@@ -36,6 +36,8 @@ Completion for modules (declared in an external JS) :
 
 # Controller management
 
+For controller management, you need to [configure tern server](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js).
+
 ## Completions
 
 Completion for controllers (declared in an external JS) : 
@@ -51,6 +53,8 @@ Completion for controllers (declared in an external JS) :
 ![Hyperlink for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHyperlinkController.png)
 
 # Angular Expression management
+
+For angular expression management, you need to [configure tern server](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE-Node.js).
 
 ## Completions
 
