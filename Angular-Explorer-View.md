@@ -16,10 +16,12 @@ This view is useful for :
 To use Angular Explorer View, you must defines the whole Javascripts files which must be used to load with Tern teh Angular modules, controllers. To do that
 you must configure *Script path*. Here a screenshot where script path was configured with an HTML file which defines "script" elements by using "Add File" button : 
 
-![Configure script path](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLConfigureScriptPath.png)
+![Configure script path file](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLConfigureScriptPathFile.png)
 
 You can define a folder with "Add Folder" which contains the Javascript files to load. This configuration is used when your scripts to load are not declared in script element
 (or if script/@src cannot be resolved if you use for instance JSP EL contextPath).
+
+![Configure script path folder](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLConfigureScriptPathFolder.png)
 
 ## Open "Angular Explorer" View
 
