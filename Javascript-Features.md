@@ -2,7 +2,21 @@
 
 ## angular
 
+Completion on angular variable : 
+
+![JS Angular Completion Angular](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSAngularCompletionAngular.png)
+
+Completion on angular module : 
+
+![JS Angular Completion Module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSAngularCompletionModule.png)
+
+Completion on angular elements like $http :
+
+![JS Angular Completion Http](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSAngularCompletionHttp.png)
+
 ## javascript
+
+![JS Completion Array](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSCompletionArray.png)
 
 # Hyperlink
 
@@ -10,7 +24,7 @@ Ctrl+Click on any javascript elements (variable, function) open hyperlink :
 
 ![JS Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSTernHyperlink1.png)
 
-If you select "Tern - Go to definition", tern is used to retrieve the definition :
+If you select "Tern - Go to definition", tern is used to search and select the javascript definition:
 
 ![JS Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSTernHyperlink2.png)
 
