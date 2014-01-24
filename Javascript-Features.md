@@ -1,3 +1,9 @@
+# JSDT Editor
+
+Tern.java extends the JSDT plugins to use tern completion, hyperlinks with the JSDT Javascript Editor. 
+
+Note : it should be possible too extend other Javascript editor with tern by developping a plugin eclipse.
+
 # Completions
 
 ## angular
