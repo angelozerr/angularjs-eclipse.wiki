@@ -14,7 +14,13 @@ Completion on angular elements like $http :
 
 ![JS Angular Completion Http](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSAngularCompletionHttp.png)
 
+Completion on injected service :
+
+![JS Angular Completion Service Injection](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSAngularCompletionServiceInjection.png)
+
 ## javascript
+
+Completion on javascript elements like array :
 
 ![JS Completion Array](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSCompletionArray.png)
 
