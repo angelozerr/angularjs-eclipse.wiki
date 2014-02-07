@@ -25,3 +25,7 @@ Completion for custom directive name :
 Hyperlink for custom directive name : 
 
 ![Hyperlink for custom directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHyperlinkCustomDirectiveAttrName.png)
+
+# Restrict AECM
+
+Support for restrict AE
