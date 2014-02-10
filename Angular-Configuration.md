@@ -11,7 +11,7 @@ Cconvert your project to AngularJS Project :
  
 Check node.js is installed.
 
-# Directives syntax
+# Customize Directives syntax
 
 In HTML editor, directives completion provides directive names with the ng-* syntax : 
 
