@@ -8,6 +8,8 @@ Highlight AngularJS directive and EL:
 
 ## Native Directive
 
+Please read [HTML directives](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Directives) for more features.
+
 ### Completions
 
 Completion for directive name : 
