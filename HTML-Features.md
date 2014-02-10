@@ -6,9 +6,9 @@ Highlight AngularJS directive and EL:
 
 # Directives management
 
-## Native Directive
-
 Please read [HTML directives](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Directives) for more features.
+
+## Native Directive
 
 ### Completions
 
