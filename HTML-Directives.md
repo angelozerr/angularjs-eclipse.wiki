@@ -8,7 +8,7 @@ Completion for directive name :
 
 ![Completion for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveAttrName.png)
 
-You can [configure directives syntax[(https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Configuration#wiki-customize-directives-syntax) in order to that completion shows you the well directive names (ng-*, ng_*, etc).
+You can [configure directives syntax](https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Configuration#wiki-customize-directives-syntax) in order to that completion shows you the well directive names (ng-*, ng_*, etc).
 
 # Completion by tags
 
