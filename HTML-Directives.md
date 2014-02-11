@@ -2,7 +2,7 @@
 
 ## Completions
 
-# Completion by name
+### Completion for directive name
 
 Completion for directive name : 
 
@@ -10,11 +10,11 @@ Completion for directive name :
 
 You can [configure directives syntax](https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Configuration#wiki-customize-directives-syntax) in order to that completion shows you the well directive names (ng-*, ng_*, etc).
 
-# Completion by tags
+### Completion by tags
 
 Some directive supports only some HTML elements. For instance ngModel can be used only for 'inpu' HTML element. The completion shows ngModel only for 'input' element.
 
-# Completion by restrict
+### Completion by restrict
 
 Angular defines 4 restricts : 
 
@@ -25,7 +25,11 @@ Angular defines 4 restricts :
 
 AngularJS Eclipse supports AE for the moment.
 
-## Hover 
+### Completion for directive parameter
+
+Some directive have parameters. A good sample is the ngPluralize directive which has required parameters like count, when and optional offset parameter. 
+
+# Hover 
 
 ![Hover for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHoverDirectiveAttrName.png)
 
