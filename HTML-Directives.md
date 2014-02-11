@@ -39,6 +39,7 @@ When you apply the completion on ngPluralize, count and when attribute are gener
 
 ![Completion for directive as element applied](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveE2.png)
 
+You can notice that directive parameter are highlighted with a light blue color.
 # Hover 
 
 ![Hover for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHoverDirectiveAttrName.png)
