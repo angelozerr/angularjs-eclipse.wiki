@@ -25,7 +25,7 @@ Angular defines 4 restricts :
 
 AngularJS Eclipse supports AE for the moment.
 
-### Completion for directive parameter
+### Completion for directive parameters
 
 Some directive have parameters. A good sample is the ngPluralize directive which has required parameters like count, when and optional offset parameter. 
 
