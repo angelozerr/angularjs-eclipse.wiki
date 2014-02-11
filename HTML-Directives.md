@@ -31,7 +31,7 @@ Some directive have parameters. A good sample is the [ngPluralize](http://docs.a
 
 ![Completion for directive parameter](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveParameterA.png)
 
-ngPluralize can be used as element (restrict=AE), you can benefit too with completion for HTML element. 
+ngPluralize can be used as element (restrict=EA), you can benefit too with completion for HTML element. 
 
 ![Completion for directive as element](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveE.png)
 
