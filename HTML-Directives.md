@@ -29,8 +29,6 @@ Angular defines 4 restricts :
 
  * M : the directive is available for comment.
 
-AngularJS Eclipse supports AE for the moment.
-
 ### Completion for directive parameters
 
 Some directive have parameters. A good sample is the [ngPluralize](http://docs.angularjs.org/api/ng.directive:ngPluralize) directive which defines required parameters like 'count', 'when' and optional 'offset' parameter:
