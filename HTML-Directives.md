@@ -27,7 +27,7 @@ AngularJS Eclipse supports AE for the moment.
 
 ### Completion for directive parameters
 
-Some directive have parameters. A good sample is the ngPluralize directive which has required parameters like count, when and optional offset parameter. 
+Some directive have parameters. A good sample is the [ngPluralize](http://docs.angularjs.org/api/ng.directive:ngPluralize) directive which defines required parameters like 'count', 'when' and optional 'offset' parameter. 
 
 ![Completion for directive parameter](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveParameterA.png)
 
@@ -35,7 +35,7 @@ ngPluralize can be used as element (restrict=AE), you can benefit too with compl
 
 ![Completion for directive as element](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveE.png)
 
-When you apply the completion on ngPluralize, count and when attribute are generated because there are required : 
+When you apply the completion on ngPluralize, 'count' and 'when' attribute are generated because there are required : 
 
 ![Completion for directive as element applied](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveE2.png)
 
