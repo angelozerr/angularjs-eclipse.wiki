@@ -19,10 +19,14 @@ Some directive supports only some HTML elements. For instance ngModel can be use
 Angular defines 4 restricts : 
 
  * A : the directive is available for attribute.
+
 ![Completion for directive parameter](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveParameterNgPluralize.png)
+
  * C : the directive is available for class attribute value.
  * E : the directive is available for element.
+
 ![Completion for directive as element](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveE.png)
+
  * M : the directive is available for comment.
 
 AngularJS Eclipse supports AE for the moment.
