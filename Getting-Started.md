@@ -12,7 +12,7 @@ Before using AngularJS Eclipse features ([HTML features](https://github.com/ange
 
 ![Convert To AngularJS Project](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ConfigureToAngularProject.png)
 
-# Configuration
+# Preferences Settings
 
 ## Node.js
 
