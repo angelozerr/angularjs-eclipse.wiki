@@ -8,7 +8,7 @@ Update site available at http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSH
 
 # AngularJS Configuration
 
-Before opening your HTML files (to see AngulaJS synt), you must  convert your project to AngularJS Project : 
+Before using AngularJS Eclipse features ([HTML features](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Features) and [Javascript features](https://github.com/angelozerr/angularjs-eclipse/wiki/Javascript-Features)) you must convert your project to AngularJS Project : 
 
 ![Convert To AngularJS Project](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ConfigureToAngularProject.png)
 
