@@ -18,6 +18,20 @@ Before using AngularJS Eclipse features ([HTML features](https://github.com/ange
 
 ### Node.js
 
+AngularJS Eclipse is based on the javascript inference engine tern.js which is written in Javascript. To use it, tern is executed with node.js (Rhino is too slow for that). You must configure 
+node.js. To do that you can :
+ 
+ * use your installed node.js. For that, you must select the "Native node" install type and select the well node file : 
+
+![Native Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationNativeNode.png)
+
+when the  native node is selected, it searchs node binary in defautt folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
+it searchs in the folders which are defines in your "PATH" environmenet.   
+
+ * use an embed node. For that you must install the embed node according your OS : 
+
+![Embed Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationEmbedNode.png)
+
 ## Project preferences
 
 ### Check tern
