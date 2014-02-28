@@ -34,12 +34,13 @@ it searchs in the folders which are defines in your "PATH" environmenet.
 
 ## Project preferences
 
-### Check tern
+### Tern Plugins
 
- * Tern Plugins
- * JSON Tern definitions
- 
-Check node.js is installed.
+![Tern Plugin](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernPluginConfiguration.png)
+
+### JSON Tern definitions
+
+![JSON Tern definitions](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernJSONTypeDefinitionConfiguration.png)
 
 ### Customize Directives syntax
 
