@@ -126,6 +126,15 @@ This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki
 
 # Troubleshooting
 
+If you have checked your configuration and completion doesn't work for HTML and Javascript editor, it means that there is a problem with tern with node.js. To verify that you can see errors with :
+
+ * **Error log** view.
+ * **Tern console**
+
+## Error log view
+
+## Tern console
+
 # Angular Explorer
 
 ![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
