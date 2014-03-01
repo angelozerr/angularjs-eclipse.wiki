@@ -114,7 +114,7 @@ Try completion on ng-app to open your module:
 
 ![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularJSEditor.png)
 
-This feature is managed by tern, if it doesn't work, see [#Troubleshooting](Troubleshooting) section.
+This feature is managed by tern, if it doesn't work, see [https://github.com/angelozerr/angularjs-eclipse/wiki/Getting-Started#Troubleshooting](Troubleshooting) section.
 
 ## Javascript Editor
 
@@ -122,7 +122,7 @@ Open a javascript editor and try to open completion for angular model:
 
 ![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
 
-This feature is managed by tern, if it doesn't work, see [#Troubleshooting](Troubleshooting) section.
+This feature is managed by tern, if it doesn't work, see [https://github.com/angelozerr/angularjs-eclipse/wiki/Getting-Started#Troubleshooting](Troubleshooting) section.
 
 # Troubleshooting
 
