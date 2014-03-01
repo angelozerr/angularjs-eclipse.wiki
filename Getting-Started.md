@@ -1,11 +1,28 @@
 # Getting Started
 
+This page explains how to install and configure *AngularJS Eclipse*. This Eclipse plugin is based on the powerfull javascript inference engine tern.js
+which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used which executes
+tern.js with [node.js](http://nodejs.org/). That's why you will see that you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
+
 # Installation 
 
-Update site available at http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/ 
+To install AngularJS Eclipse you can use those update sites : 
+
+ * [http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/](http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/) which is the current snapshot update site. This update site is the last version (not released)
+ build by [angularjs-eclipse cloudbees job](https://opensagres.ci.cloudbees.com/job/angularjs-eclipse/). 
+
+When you will use AngularJS Eclipse update site you will see that:
 
 ![Update site](https://github.com/angelozerr/angularjs-eclipse/wiki/images/PluginInstallationWithUpdateSite.png)
 
+You must select:
+
+ * *AngularJS Eclipse Tooling* which is AngularJS Eclipse plugins .
+ * select the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
+ * *Tern* to use tern with Eclipse IDE.
+ * *Tern - JSDT* to benefit with angular (jquery, etc) completions and hyperlink in Javascript JSDT Editor.
+ * *Tern - server - Node.js* to use tern with node.js.
+ 
 # AngularJS Configuration
 
 Before using AngularJS Eclipse features ([HTML features](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Features) and [Javascript features](https://github.com/angelozerr/angularjs-eclipse/wiki/Javascript-Features)) you must convert your project to AngularJS Project : 
@@ -18,10 +35,10 @@ Before using AngularJS Eclipse features ([HTML features](https://github.com/ange
 
 ### Node.js
 
-AngularJS Eclipse is based on the javascript inference engine tern.js which is written in Javascript. To use it, tern is executed with node.js (Rhino is too slow for that). You must configure 
-node.js. To do that you can :
+AngularJS Eclipse is based on the javascript inference engine tern.js which is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure 
+[node.js](http://nodejs.org/). To do that you can :
  
- * use your installed node.js. For that, you must select the "Native node" install type and select the well node file : 
+ * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
 ![Native Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationNativeNode.png)
 
