@@ -64,3 +64,9 @@ You can select other starts with and delimiters. You can see in the textarea the
 After validating your configuration, completion will show you directive names with other syntaxes :
 
 ![HTMLAngularConfigureDirective3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective4.png)
+
+# Angular Explorer
+
+![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
+
+![Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularExplorer.png)
