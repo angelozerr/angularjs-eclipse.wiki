@@ -35,6 +35,8 @@ This section explains how to configure tern and angular.
 
 ## Global Preferences
 
+This section is about "global preferences" dialog that you open  with **Window/Preferences**.
+
 ### Node.js
 
 AngularJS Eclipse is based on the javascript inference engine tern.js which is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure 
