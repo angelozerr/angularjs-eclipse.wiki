@@ -165,7 +165,7 @@ Angular Explorer View gives you the capability to display Angular elements like 
 
 ![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
 
-After that you can use it :
+After that you can see your modules, controllers, etc :
 
 ![Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularExplorer.png)
 
