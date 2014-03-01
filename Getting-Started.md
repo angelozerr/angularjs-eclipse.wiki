@@ -70,3 +70,13 @@ After validating your configuration, completion will show you directive names wi
 ![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
 
 ![Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularExplorer.png)
+
+# HTML Editor
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/OpenWithAngularJSEditor.png)
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularJSEditor.png)
+
+# Javascript Editor
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
