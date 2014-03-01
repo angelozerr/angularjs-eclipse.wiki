@@ -49,7 +49,7 @@ AngularJS Eclipse is based on the javascript inference engine https://github.com
 when the  native node is selected, it searches node binary in default folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
 it searches in your node in your "PATH" environment.   
 
-If you wish to [download and install node.js](http://nodejs.org/download/), it's important to restart your computer before using AngularJS Eclipse in order your OS update correctly your "PATH" environment with your installed node.js.
+If you wish to [download and install node.js](http://nodejs.org/download/), it's important to restart your computer before using AngularJS Eclipse in order to your OS update correctly your "PATH" environment with your installed node.js.
 
  * use an embed node. For that you must install the well embed node.js according your OS : 
 
