@@ -42,6 +42,10 @@ it searchs in the folders which are defines in your "PATH" environmenet.
 
 ![JSON Tern definitions](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernJSONTypeDefinitionConfiguration.png)
 
+### Scripts path
+
+![Script paths](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernScriptPathsConfiguration.png)
+
 ### Customize Directives syntax
 
 In HTML editor, directives completion provides directive names with the ng-* syntax : 
