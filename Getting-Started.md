@@ -153,11 +153,20 @@ If you retry to execute completion for instance to use tern server, you will see
 
 When you will have not problem, you can see the JSON request/response of the tern server when it is use it:
 
-See [Tern Console](https://github.com/angelozerr/tern.java/wiki/Tern-Console) for more information.
 ![TernConsoleOK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOK.png)
+
+See [Tern Console](https://github.com/angelozerr/tern.java/wiki/Tern-Console) for more information.
+
+If you have again, problem, please create an issue [here](https://github.com/angelozerr/angularjs-eclipse/issues?state=open).
 
 # Angular Explorer
 
+Angular Explorer View gives you the capability to display Angular elements like modules, controllers of your AngularJS application. To open it go to **Window/Show View** and select **Angular Explorer**  :
+
 ![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
 
+After that you can use it :
+
 ![Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularExplorer.png)
+
+Please read [Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View) for more information.
