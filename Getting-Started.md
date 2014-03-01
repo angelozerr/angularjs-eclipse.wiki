@@ -1,8 +1,8 @@
 # Getting Started
 
-This page explains how to install and configure *AngularJS Eclipse*. This Eclipse plugin is based on the powerfull javascript inference engine tern.js
-which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used which executes
-tern.js with [node.js](http://nodejs.org/). That's why you will see that you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
+This page explains how to install and configure **AngularJS Eclipse**. This Eclipse plugin is based on the powerfull javascript inference engine [tern.js](http://ternjs.net/)
+which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
+tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
 
 # Installation 
 
@@ -17,11 +17,11 @@ When you will use AngularJS Eclipse update site you will see that:
 
 You must select:
 
- * *AngularJS Eclipse Tooling* which is AngularJS Eclipse plugins .
+ * **AngularJS Eclipse Tooling** which is AngularJS Eclipse plugins .
  * select the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
- * *Tern* to use tern with Eclipse IDE.
- * *Tern - JSDT* to benefit with angular (jquery, etc) completions and hyperlink in Javascript JSDT Editor.
- * *Tern - server - Node.js* to use tern with node.js.
+ * **Tern** to use tern with Eclipse IDE.
+ * **Tern - JSDT** to benefit with angular (jquery, etc) completions and hyperlink in Javascript JSDT Editor.
+ * **Tern - server - Node.js** to use tern with node.js.
  
 # AngularJS Configuration
 
