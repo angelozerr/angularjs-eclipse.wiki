@@ -98,18 +98,36 @@ After validating your configuration, completion will show you directive names wi
 
 ![HTMLAngularConfigureDirective3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective4.png)
 
+# Let's go!
+
+At this step we have finished to configure AngularJS Eclipse, now it's time to check that everything works (tern with node.js is well configured).
+
+## HTML Editor
+
+Open an HTML file by using **Open with/AngularJS Editor** :
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/OpenWithAngularJSEditor.png)
+
+If you open your HTML file without this editor, you will have not angular syntax coloration, but completion, hyperlink should working.
+
+Try completion on ng-app to open your module:
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularJSEditor.png)
+
+This feature is managed by tern, if it doesn't work, see [#Troubleshooting](Troubleshooting) section.
+
+## Javascript Editor
+
+Open a javascript editor and try to open completion for angular model:
+
+![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
+
+This feature is managed by tern, if it doesn't work, see [#Troubleshooting](Troubleshooting) section.
+
+# Troubleshooting
+
 # Angular Explorer
 
 ![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
 
 ![Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularExplorer.png)
-
-# HTML Editor
-
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/OpenWithAngularJSEditor.png)
-
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularJSEditor.png)
-
-# Javascript Editor
-
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
