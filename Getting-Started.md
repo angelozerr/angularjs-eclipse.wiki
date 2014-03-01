@@ -1,6 +1,6 @@
 # Getting Started
 
-This page explains how to install and configure **AngularJS Eclipse**. This Eclipse plugin is based on the powerfull javascript inference engine [tern.js](http://ternjs.net/)
+This page explains how to install and configure **AngularJS Eclipse**. This Eclipse plugin is based on the powerful javascript inference engine [tern.js](http://ternjs.net/)
 which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
 tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
 
@@ -31,6 +31,8 @@ Before using AngularJS Eclipse features ([HTML features](https://github.com/ange
 
 # Preferences Settings
 
+This section explains how to configure tern and angular.
+
 ## Global Preferences
 
 ### Node.js
@@ -42,10 +44,12 @@ AngularJS Eclipse is based on the javascript inference engine tern.js which is w
 
 ![Native Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationNativeNode.png)
 
-when the  native node is selected, it searchs node binary in defautt folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
-it searchs in the folders which are defines in your "PATH" environmenet.   
+when the  native node is selected, it searches node binary in default folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
+it searches in your node in your "PATH" environment.   
 
- * use an embed node. For that you must install the embed node according your OS : 
+If you wish to [download and install node.js](http://nodejs.org/download/), it's important to restart your computer before using AngularJS Eclipse in order your OS update correctly your "PATH" environment with your installed node.js.
+
+ * use an embed node. For that you must install the well embed node.js according your OS : 
 
 ![Embed Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationEmbedNode.png)
 
