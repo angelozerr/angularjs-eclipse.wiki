@@ -69,7 +69,7 @@ The angular plugin gives you the capability to retrieve module, controllers,(cus
 
 ### JSON Tern definitions
 
-tern.js provides several [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). If you wish to benefit with completion about ecma5 (ex: document.get...), select it. It provides too a jquery definition. For angular, the definition is inside the angular plugin.
+tern.js provides several [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). If you wish to benefit with completion about browser model (ex: document.get...), select it. It provides too an ecma5, jquery definition. For angular, the definition is inside the angular plugin.
 
 ![JSON Tern definitions](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernJSONTypeDefinitionConfiguration.png)
 
