@@ -100,9 +100,27 @@ After validating your configuration, completion will show you directive names wi
 
 ### Validation
 
-WTP provides 2 types of validators (total and partial). If you validate your HTML file which contains directives
+If you validate with "Validate" menu contextual menu :  
 
-todo....
+![HTMLAngularValidatorValidate](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorValidate.png)
+
+you will see that AngularJS directives will have warn messages : 
+
+![HTMLAngularValidatorWarnDirective](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorWarnDirective.png)
+
+In this sample you have 2 warnings messages :
+
+ * a warning with ng-app which is an Angular directive
+ * a warning with "a" attribute in the head element which doesn't exist.
+   
+You could disable the warning message for unknown attribute, but AngularJS Eclipse provides the "HTML Angular Syntax Validator" which is an 
+extension of the "HTML Syntax Validator" to support Angular directives. To use this Angular validator, you must enable it and disable "HTML Syntax Validator" : 
+
+![HTMLAngularValidatorUseAngular](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorUseAngular.png)
+
+If you revalidate you will see that directive are not marked as warning and other unknown attributes are marked as warning : 
+
+![HTMLAngularValidatorWarnUnknownAttr](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorWarnUnknownAttr.png)
 
 # Let's go!
 
