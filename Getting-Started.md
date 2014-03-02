@@ -98,6 +98,12 @@ After validating your configuration, completion will show you directive names wi
 
 ![HTMLAngularConfigureDirective3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective4.png)
 
+### Validation
+
+WTP provides 2 types of validators (total and partial). If you validate your HTML file which contains directives
+
+todo....
+
 # Let's go!
 
 At this step we have finished to configure AngularJS Eclipse, now it's time to check that everything works (tern with node.js is well configured).
