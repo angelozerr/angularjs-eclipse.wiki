@@ -4,6 +4,8 @@ This page explains how to install and configure **AngularJS Eclipse**. This Ecli
 which is written in javascript. To use this engine on Java context, [tern.java](https://github.com/angelozerr/tern.java) is used. It executes
 tern.js with [node.js](http://nodejs.org/). That's why you will see that, you must install [node.js](http://nodejs.org/) server or use an embed [node.js](http://nodejs.org/). 
 
+If you don't install node.js or don't use an embed node.js, only syntax coloring and completions directives will be available in HTML editor.
+
 # Installation 
 
 To install AngularJS Eclipse you can use those update sites : 
