@@ -39,8 +39,7 @@ This section is about "global preferences" dialog that you open  with **Window/P
 
 ### Node.js
 
-AngularJS Eclipse is based on the javascript inference engine https://github.com/angelozerr/angularjs-eclipse/wiki/Getting-Started which is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure 
-[node.js](http://nodejs.org/). To do that you can :
+AngularJS Eclipse is based on the javascript inference engine [tern.js](http://ternjs.net/) is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
