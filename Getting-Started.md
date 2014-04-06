@@ -8,10 +8,17 @@ If you don't install node.js or don't use an embed node.js, only syntax coloring
 
 # Installation 
 
-To install AngularJS Eclipse you can use those update sites : 
+AngularJS Eclipse is developped/tested with Eclipse Kepler. It is adwised to use Kepler (even if AngularJS Eclipse could work with older version of Eclipse).
 
- * [http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/](http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/) which is the current snapshot update site. This update site is the last version (not released)
- build by [angularjs-eclipse cloudbees job](https://opensagres.ci.cloudbees.com/job/angularjs-eclipse/). 
+AngularJS Eclipse provides 2 Update Site for install it :
+
+ * use http://oss.opensagres.fr/angularjs-eclipse/0.1.0/ if you wish to nstall the last release of AngularJS Eclipse.
+ * use http://oss.opensagres.fr/angularjs-eclipse/0.1.1-SNAPSHOT/ if you wish to install the current version of AngularJS Eclipse which is not released. This update site is the last version (not released)
+ build by [angularjs-eclipse cloudbees job](https://opensagres.ci.cloudbees.com/job/angularjs-eclipse/)
+
+IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/, please uninstall it before installing AngularJS Eclipse, otherwise Eclipse update site will not install AngularjS Eclipse.
+
+See [Installation - Update Site](https://github.com/angelozerr/angularjs-eclipse/wiki/Installation---Update-Site) for more informations about update sites.
 
 When you will use AngularJS Eclipse update site you will see that:
 
