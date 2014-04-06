@@ -9,6 +9,6 @@ IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/
 
 # Releases
 
-## 0.1.0
+## 0.1.0 on 06/04/2014
 
 Update site for 0.1.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.1.0/
