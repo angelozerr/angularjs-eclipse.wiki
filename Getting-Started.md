@@ -19,10 +19,9 @@ When you will use AngularJS Eclipse update site you will see that:
 You must select:
 
  * **AngularJS Eclipse Tooling** which is AngularJS Eclipse plugins .
- * select the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
- * **Tern** to use tern with Eclipse IDE.
- * **Tern - JSDT** to benefit with angular (jquery, etc) completions and hyperlink in Javascript JSDT Editor.
- * **Tern - server - Node.js** to use tern with node.js.
+ * the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
+ * **Tern IDE** to use tern with Eclipse IDE.
+ * **Tern - Tooling** if you want to generate tern plugin, JSON Type Definition or Web Browser editor (CodeMirror, Ace, Orion) with tern. For more information please read [Tern Toolings](https://github.com/angelozerr/tern.java/wiki/Tern-Toolings)
  
 # AngularJS Configuration
 
