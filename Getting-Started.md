@@ -10,7 +10,7 @@ If you don't install node.js or don't use an embed node.js, only syntax coloring
 
 AngularJS Eclipse is developped/tested with Eclipse Kepler. It is adwised to use Kepler (even if AngularJS Eclipse could work with older version of Eclipse).
 
-To install AngularJS Eclipse, please read [Installation - Update Site](https://github.com/angelozerr/angularjs-eclipse/wiki/Installation---Update-Site) section.
+To install AngularJS Eclipse, please read [Installation - Update Site](Installation-Update-Site) section.
 
 When you will use AngularJS Eclipse update site you will see that:
 
