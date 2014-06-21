@@ -1,1 +1,3 @@
-see https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.3.0
+Here's a list of the most noteworthy things in the AngularJS Eclipse 0.3.0 release which will be available for download on June/July 2014. You can see [issues for 0.3.0](https://github.com/angelozerr/angularjs-eclipse/issues?milestone=1&page=1&state=closed)
+
+The most improvment of 0.3.0 comes from the [tern.java](https://github.com/angelozerr/tern.java). Please read [New and Noteworthy 0.3.0 of tern.java]( https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.3.0)
