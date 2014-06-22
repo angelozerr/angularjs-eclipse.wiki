@@ -58,25 +58,23 @@ If you wish to [download and install node.js](http://nodejs.org/download/), it's
 
 This section is about "project properties" dialog which is available if you select your project and use "Properties" menu item of the contextual menu (or Alt/Enter).
 
-### Tern Plugins
+### Tern Modules
 
-tern.js provides several [Tern Plugin](http://ternjs.net/doc/manual.html#plugins). Check that **angular** plugin is checked :
+Tern module is a [Tern Plugin](http://ternjs.net/doc/manual.html#plugins) or [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). Check that **angular** plugin is checked :
 
 ![Tern Plugin](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernPluginConfiguration.png). 
 
 The angular plugin gives you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and Javascript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
 
-### JSON Tern definitions
-
-tern.js provides several [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). If you wish to benefit with completion about browser model (ex: document.get...), select it. It provides too an ecma5, jquery definition. For angular, the definition is inside the angular plugin.
-
-![JSON Tern definitions](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernJSONTypeDefinitionConfiguration.png)
+You can select other tern module like jQuery for instance to benefit with jQuery completion inside Javascript Editor.
 
 ### Scripts path
 
 When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your Javascript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
 
 ![Script paths](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernScriptPathsConfiguration.png)
+
+For more information, please read [Tern Script Path](https://github.com/angelozerr/tern.java/Tern-Script-Path)
 
 ### Customize Directives syntax
 
