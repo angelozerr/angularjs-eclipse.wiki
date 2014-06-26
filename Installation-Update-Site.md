@@ -12,6 +12,8 @@ IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/
 
 Update site for 0.3.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.3.0/
 
+See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.3.0) for more information.
+
 ## 0.2.0 on 27/05/2014
 
 Update site for 0.2.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.2.0/
