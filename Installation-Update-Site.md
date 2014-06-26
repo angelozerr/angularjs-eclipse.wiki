@@ -9,6 +9,7 @@ AngularJS Eclipse provides 2 Update Site for install it :
 IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/, please uninstall it before installing AngularJS Eclipse, otherwise Eclipse update site will not install AngularjS Eclipse.
 
 ## 0.3.0 on 24/06/2014 (released)
+## 0.3.0 on 24/06/2014 (released)
 
 Update site for 0.3.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.3.0/
 
