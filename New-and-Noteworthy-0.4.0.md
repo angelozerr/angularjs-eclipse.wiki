@@ -9,3 +9,22 @@ Please read [New and Noteworthy 0.4.0 of tern.java]( https://github.com/angeloze
 See [issue 70](https://github.com/angelozerr/angularjs-eclipse/issues/70) : 
 
 ![Controller as](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularControllerAs.png)
+
+## Completion/Hover Popup
+
+Hover and completion uses a popup to display useful informations. This popup was improved by using BrowserInformationControl like JDT does : 
+
+ * image icons are used inside the popup
+ * hyperlink are available : click on hyperlink opens a Web Browser.
+
+Before this improvment, popup had not image and available hyperlink : 
+
+![Old Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/OldHTMLAngularHover.png)
+
+Since 4.0.0, the popup is improved. Here a screenshot with text hover :
+
+![Old Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/NewHTMLAngularHover.png)
+
+Here a screenshot with completion : 
+
+![New Completion](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/NewHTMLAngularCompletion.png)
