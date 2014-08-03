@@ -28,3 +28,14 @@ Since 4.0.0, the popup is improved. Here a screenshot with text hover :
 Here a screenshot with completion : 
 
 ![New Completion](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/NewHTMLAngularCompletion.png)
+
+## Expression Hover
+
+![Expression Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHover.png)
+
+## Expression Hyperlink
+
+![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink2.png)
+
+
+![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink2.png)
