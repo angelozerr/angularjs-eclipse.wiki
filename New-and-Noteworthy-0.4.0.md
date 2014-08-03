@@ -35,7 +35,7 @@ Here a screenshot with completion :
 
 ## Expression Hyperlink
 
-![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink2.png)
+![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink1.png)
 
 
 ![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink2.png)
