@@ -31,11 +31,17 @@ Here a screenshot with completion :
 
 ## Expression Hover
 
+If you hover with your mouse an angular expression, you will see some information about the 
+JavaScript model :
+
 ![Expression Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHover.png)
 
 ## Expression Hyperlink
 
+You can too open the JavaScript model used in an angular expression with Ctrl+Click or F3 : 
+
 ![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink1.png)
 
+This action opens the well JavaScript file and select the JavaScript model : 
 
 ![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink2.png)
