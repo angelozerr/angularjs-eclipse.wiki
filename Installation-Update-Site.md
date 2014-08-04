@@ -12,6 +12,8 @@ IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/
 
 Update site for 0.4.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.4.0-SNAPSHOT/
 
+See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.4.0) for more information.
+
 ## 0.3.0 on 24/06/2014 (released)
 
 Update site for 0.3.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.3.0/
