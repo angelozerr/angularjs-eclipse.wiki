@@ -119,9 +119,9 @@ If you revalidate you will see that directive are not marked as warning and othe
 
 ![HTMLAngularValidatorWarnUnknownAttr](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorWarnUnknownAttr.png)
 
-## JSP 
+### Validation & JSP
 
-If you use JSP, you must disable **JSP Content Validator** and enable "JSP Angular Content Validator".
+If you use JSP, you must disable **JSP Content Validator** and enable **JSP Angular Content Validator**.
 
 # Let's go!
 
