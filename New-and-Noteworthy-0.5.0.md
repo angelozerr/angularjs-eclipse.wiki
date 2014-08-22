@@ -4,6 +4,23 @@ Please read [New and Noteworthy 0.5.0 of tern.java]( https://github.com/angeloze
 
 # JSP Features
 
+## Highlighting
+
+AngularJS Eclipse support highlighting for Angular expression and directive like HTML editor : 
+ 
+![JSP Angular Highlighting](images/0.5.0/JSPAngularHighlighting.png)
+
+To manage that it uses **org.eclipse.wst.sse.ui.semanticHighlighting** extension point. Here the extension point which manages directive highlight : 
+
+	 <extension
+	       point="org.eclipse.wst.sse.ui.semanticHighlighting">
+	    <highlighting
+	          class="org.eclipse.angularjs.ui.style.DirectiveSemanticHighlighting"
+	          target="org.eclipse.jst.jsp.core.jspsource"
+	          styleStringKey="directiveName">
+	    </highlighting>
+	 </extension>
+
 ## Validation
 
 JSP validation (use JSP file with Angular) was developped like HTML validation (use HTML file with Angular). To enable JSP Angular Validation, you must go in your project properties Validation menu item and:
