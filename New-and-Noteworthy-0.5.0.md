@@ -6,7 +6,7 @@ Please read [New and Noteworthy 0.5.0 of tern.java]( https://github.com/angeloze
 
 ## Highlighting
 
-AngularJS Eclipse support highlighting for Angular expression and directive like HTML editor : 
+AngularJS Eclipse supports highlighting inside JSP for Angular expression and directive like HTML editor : 
  
 ![JSP Angular Highlighting](images/0.5.0/JSPAngularHighlighting.png)
 
