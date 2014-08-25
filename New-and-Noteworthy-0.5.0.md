@@ -2,6 +2,32 @@ Here's a list of the most noteworthy things in the AngularJS Eclipse 0.5.0 relea
 
 Please read [New and Noteworthy 0.5.0 of tern.java]( https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.5.0)
 
+# HTML Features
+
+Before 0.5.0, AngularJS Eclipse extended WTP DOM Document to support Angular expression region by redefining the WTP HTML JFlex parser (like PDT have done).
+But it was a bad idea, because other editor kind like JSP didn't benefit with this feature (Angular Expression was not highlighted inside JSP). The extension of 
+WTP DOM Document to support Angular expression was removed in 0.5.0 and highlight is managed now with **org.eclipse.wst.sse.ui.semanticHighlighting** extension point like XSL editor does.
+
+In other words : 
+
+ * **AngularJS Editor was removed**. Now you open your HTML with standard WTP HTML editor.
+ * **Highlight is now supported inside both HTML and JSP** with **org.eclipse.wst.sse.ui.semanticHighlighting** extension point like XSL editor does
+ * **Configuring the interpolation markup** to use other start, end symbols than *{{* and *}}*
+
+## Configuring the interpolation markup
+
+By default, interpolation markup used for start/end symbols for angular expression are *{{* and *}}* :
+
+![Default interpolation markup](images/0.5.0/DefaultInterpolationMarkup.png)
+
+You can customize those symbols with project preferences property : 
+
+![Customizing interpolation markup](images/0.5.0/CustomizingInterpolationMarkup.png)
+
+And use your symbol inside HTML :
+
+![Customized interpolation markup](images/0.5.0/CustomizedInterpolationMarkup.png)
+
 # JSP Features
 
 ## Highlighting
