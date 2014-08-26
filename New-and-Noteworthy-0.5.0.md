@@ -28,6 +28,20 @@ And use your symbol inside HTML :
 
 ![Customized interpolation markup](images/0.5.0/CustomizedInterpolationMarkup.png)
 
+## HTML Angular Tag Proposals
+
+When you open completion inside angular expression, angular completion item are displayed in the popup on the last : 
+
+![Completion Order Angular On Last](images/0.5.0/CompletionOrderAngularOnLast.png)
+
+To avoid this problem, Angular completion was categorized on new category called **HTML Angular Tag Proposals**. You can go at **Web / HTML Files / Editor / Content Assist** preferences and set **HTML Angular Tag Proposals** on the first of the list **Default Proposal Categories** :
+
+![HTML Angular Tag Proposals On HTML](images/0.5.0/HTMLAngularTagProposalsOnHTML.png)
+
+After that, angular completion is displayed on first : 
+
+![Completion Order Angular On First](images/0.5.0/CompletionOrderAngularOnFirst.png)
+
 # JSP Features
 
 ## Highlighting
@@ -75,3 +89,8 @@ You will see marked errors :
 
 ![Angular Validate](images/0.5.0/AngularValidationResults.png)
 
+## HTML Angular Tag Proposals
+
+Like HTML editor, you can set angular completion on first. You can go at **Web / JSP Files / Editor / Content Assist** preferences and set **HTML Angular Tag Proposals** on the first of the list **Default Proposal Categories** :
+
+![HTML Angular Tag Proposals On JSP](images/0.5.0/HTMLAngularTagProposalsOnJSP.png)
