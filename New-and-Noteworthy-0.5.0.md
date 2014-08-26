@@ -42,6 +42,13 @@ After that, angular completion is displayed on first :
 
 ![Completion Order Angular On First](images/0.5.0/CompletionOrderAngularOnFirst.png)
 
+## Support for controller without $scope
+
+0.5.0 supports now function declared inside controller (it doesn't work for global function) 
+which are not $scope. The angular tern module inject the function to retrieve the model : 
+
+![Controller Without Scope Support](images/0.5.0/ControllerWithoutScopeSupport.png)
+
 # JSP Features
 
 ## Highlighting
