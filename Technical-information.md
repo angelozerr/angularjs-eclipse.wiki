@@ -16,10 +16,10 @@ AngularTokenizer is a good idea to highlight {{}} epression and manage completio
 ecma5, jquery...
  * As tern is written in Javacsript, AngularJS Eclipse uses [tern.java](https://github.com/angelozerr/tern.java).
  * [tern.java](https://github.com/angelozerr/tern.java) gives you the capability to execute tern in Java context. It provides several implementation :
-  * with Rhino, but it's bad idea to use it for big Javascript file (slow and out of memory problem).
+  * with Rhino, but it's bad idea to use it for big JavaScript file (slow and out of memory problem).
   * with node.js. this implementation starts tern with node.js process and call it with an HTTP client. It's the prefered mean to use Tern in Java.
  * to avoid installing node.js, tern.java provides for each OS, an embed node.js executable hosted in Eclipse plugins.
 
 # JSDT extension
 
-[tern.java](https://github.com/angelozerr/tern.java) provides an extension to add tern completion in their Javascript Editor. See [Tern Eclipse IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)
+[tern.java](https://github.com/angelozerr/tern.java) provides an extension to add tern completion in their JavaScript Editor. See [Tern Eclipse IDE](https://github.com/angelozerr/tern.java/wiki/Tern-Eclipse-IDE)

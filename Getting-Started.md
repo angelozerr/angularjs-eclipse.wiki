@@ -25,7 +25,7 @@ You must select:
  
 # AngularJS Configuration
 
-Before using AngularJS Eclipse features ([HTML features](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Features) and [Javascript features](https://github.com/angelozerr/angularjs-eclipse/wiki/Javascript-Features)) you must convert your project to AngularJS Project : 
+Before using AngularJS Eclipse features ([HTML features](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Features) and [JavaScript features](https://github.com/angelozerr/angularjs-eclipse/wiki/JavaScript-Features)) you must convert your project to AngularJS Project : 
 
 ![Convert To AngularJS Project](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ConfigureToAngularProject.png)
 
@@ -39,7 +39,7 @@ This section is about "global preferences" dialog that you open  with **Window/P
 
 ### Node.js
 
-AngularJS Eclipse is based on the javascript inference engine [tern.js](http://ternjs.net/) is written in Javascript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
+AngularJS Eclipse is based on the javascript inference engine [tern.js](http://ternjs.net/) is written in JavaScript. To use it, tern is executed with [node.js](http://nodejs.org/) (Rhino is too slow for that). You must configure [node.js](http://nodejs.org/). To do that you can :
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
@@ -64,13 +64,13 @@ Tern module is a [Tern Plugin](http://ternjs.net/doc/manual.html#plugins) or [JS
 
 ![Tern Plugin](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernPluginConfiguration.png). 
 
-The angular plugin gives you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and Javascript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
+The angular plugin gives you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and JavaScript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
 
-You can select other tern module like jQuery for instance to benefit with jQuery completion inside Javascript Editor.
+You can select other tern module like jQuery for instance to benefit with jQuery completion inside JavaScript Editor.
 
 ### Scripts path
 
-When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your Javascript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
+When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your JavaScript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
 
 ![Script paths](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernScriptPathsConfiguration.png)
 
@@ -141,7 +141,7 @@ Try completion on ng-app to open your module:
 
 This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki-troubleshooting) section.
 
-## Javascript Editor
+## JavaScript Editor
 
 Open a javascript editor and try to open completion for angular model:
 
@@ -151,7 +151,7 @@ This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki
 
 # Troubleshooting
 
-If you have checked your configuration and completion doesn't work for HTML and Javascript editor, it means that there is a problem with tern with node.js. To verify that you can see errors with :
+If you have checked your configuration and completion doesn't work for HTML and JavaScript editor, it means that there is a problem with tern with node.js. To verify that you can see errors with :
 
  * **Error log** view.
  * **Tern console**
