@@ -8,7 +8,7 @@ If you don't install node.js or don't use an embed node.js, only syntax coloring
 
 # Installation 
 
-AngularJS Eclipse is developped/tested with Eclipse Kepler. It is adwised to use Kepler (even if AngularJS Eclipse could work with older version of Eclipse).
+AngularJS Eclipse is developped/tested with Eclipse Luna. It is adwised to use Luna (even if AngularJS Eclipse could work with older version of Eclipse).
 
 To install AngularJS Eclipse, please read [Installation - Update Site](Installation-Update-Site) section.
 
