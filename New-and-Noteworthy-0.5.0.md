@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the AngularJS Eclipse 0.5.0 release which will be available for download on ?. You can see [issues for 0.5.0](https://github.com/angelozerr/angularjs-eclipse/issues?milestone=3&page=1&state=closed)
+Here's a list of the most noteworthy things in the AngularJS Eclipse 0.5.0 release which will be available for download on September 2014. You can see [issues for 0.5.0](https://github.com/angelozerr/angularjs-eclipse/issues?milestone=3&page=1&state=closed)
 
 Please read [New and Noteworthy 0.5.0 of tern.java]( https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.5.0)
 
