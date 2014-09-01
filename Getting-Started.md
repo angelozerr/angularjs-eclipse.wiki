@@ -8,26 +8,27 @@ If you don't install node.js or don't use an embed node.js, only syntax coloring
 
 # Installation 
 
-AngularJS Eclipse is developped/tested with Eclipse Luna. It is adwised to use Luna (even if AngularJS Eclipse could work with older version of Eclipse).
+AngularJS Eclipse is developed/tested with Eclipse 4.4 (Luna). It is advised to use Luna (even if AngularJS Eclipse could work with older version of Eclipse).
 
 To install AngularJS Eclipse, please read [Installation - Update Site](Installation-Update-Site) section.
 
 When you will use AngularJS Eclipse update site you will see that:
 
-![Update site](https://github.com/angelozerr/angularjs-eclipse/wiki/images/PluginInstallationWithUpdateSite.png)
+![Update site](images/PluginInstallationWithUpdateSite.png)
 
 You must select:
 
  * **AngularJS Eclipse Tooling** which is AngularJS Eclipse plugins .
- * the well *Embed Node.js* according your OS, only if you have not [node.js](http://nodejs.org/) installed on your computer.
+ * **AngularJS support for JSP** if you wish to use JSP with AngularJS.
+ * **Tern - Embed Node.js** if you have not [node.js](http://nodejs.org/) installed on your computer. Node.js is required to execute tern.js.
  * **Tern IDE** to use tern with Eclipse IDE.
  * **Tern - Tooling** if you want to generate tern plugin, JSON Type Definition or Web Browser editor (CodeMirror, Ace, Orion) with tern. For more information please read [Tern Toolings](https://github.com/angelozerr/tern.java/wiki/Tern-Toolings)
  
 # AngularJS Configuration
 
-Before using AngularJS Eclipse features ([HTML features](https://github.com/angelozerr/angularjs-eclipse/wiki/HTML-Features) and [JavaScript features](https://github.com/angelozerr/angularjs-eclipse/wiki/JavaScript-Features)) you must convert your project to AngularJS Project : 
+Before using AngularJS Eclipse features ([HTML features](HTML-Features) and [JavaScript features](JavaScript-Features)) you must convert your project to AngularJS Project : 
 
-![Convert To AngularJS Project](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ConfigureToAngularProject.png)
+![Convert To AngularJS Project](images/ConfigureToAngularProject.png)
 
 # Preferences Settings
 
@@ -43,7 +44,7 @@ AngularJS Eclipse is based on the javascript inference engine [tern.js](http://t
  
  * use your installed [node.js](http://nodejs.org/). For that, you must select the "Native node" install type and select the well node file : 
 
-![Native Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationNativeNode.png)
+![Native Node](images/TernNodejsConfigurationNativeNode.png)
 
 when the  native node is selected, it searches node binary in default folders installation (ex : "C:\Program Files\nodejs\node.exe" for Windows) and if it doesn't find,
 it searches in your node in your "PATH" environment.   
@@ -52,7 +53,7 @@ If you wish to [download and install node.js](http://nodejs.org/download/), it's
 
  * use an embed node. For that you must install the well embed node.js according your OS : 
 
-![Embed Node](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernNodejsConfigurationEmbedNode.png)
+![Embed Node](images/TernNodejsConfigurationEmbedNode.png)
 
 ## Project preferences
 
@@ -62,7 +63,7 @@ This section is about "project properties" dialog which is available if you sele
 
 Tern module is a [Tern Plugin](http://ternjs.net/doc/manual.html#plugins) or [JSON Type definition](http://ternjs.net/doc/manual.html#typedef). Check that **angular** plugin is checked :
 
-![Tern Plugin](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernPluginConfiguration.png). 
+![Tern Plugin](images/TernPluginConfiguration.png). 
 
 The angular plugin gives you the capability to retrieve module, controllers,(custom)  directives, etc from your javascript, manages completion hyperlink, hover, validation in HTML and JavaScript editor. It's enable to emulate the angular injection on your $scope, $http, etc.
 
@@ -72,7 +73,7 @@ You can select other tern module like jQuery for instance to benefit with jQuery
 
 When tern is used for completion, validation, hover, hyperlink, it must load before (just the first time) a list of your JavaScript. To do that you must configure your script paths by selecting your js folder which contains your javascripts (it's the same thing than for Java build path) :
 
-![Script paths](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernScriptPathsConfiguration.png)
+![Script paths](images/TernScriptPathsConfiguration.png)
 
 For more information, please read [Tern Script Path](https://github.com/angelozerr/tern.java/Tern-Script-Path)
 
@@ -80,30 +81,30 @@ For more information, please read [Tern Script Path](https://github.com/angeloze
 
 In HTML editor, directives completion provides directive names with the ng-* syntax : 
 
-![HTMLAngularConfigureDirective1](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective1.png)
+![HTMLAngularConfigureDirective1](images/HTMLAngularConfigureDirective1.png)
 
 Angular supports several syntax like starting with 'x-', 'data-' and use ':', '-', '_' delimiters. You can customize the syntax that you wish for completion
 with the project properties. By default you will see this configuration :
 
-![HTMLAngularConfigureDirective2](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective2.png)
+![HTMLAngularConfigureDirective2](images/HTMLAngularConfigureDirective2.png)
 
 You can select other starts with and delimiters. You can see in the textarea the directive names that completion will show :
 
-![HTMLAngularConfigureDirective3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective3.png)
+![HTMLAngularConfigureDirective3](images/HTMLAngularConfigureDirective3.png)
 
 After validating your configuration, completion will show you directive names with other syntaxes :
 
-![HTMLAngularConfigureDirective3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularConfigureDirective4.png)
+![HTMLAngularConfigureDirective3](images/HTMLAngularConfigureDirective4.png)
 
 ### Validation
 
 If you validate with "Validate" menu contextual menu :  
 
-![HTMLAngularValidatorValidate](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorValidate.png)
+![HTMLAngularValidatorValidate](images/HTMLAngularValidatorValidate.png)
 
 you will see that AngularJS directives will have warn messages : 
 
-![HTMLAngularValidatorWarnDirective](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorWarnDirective.png)
+![HTMLAngularValidatorWarnDirective](images/HTMLAngularValidatorWarnDirective.png)
 
 In this sample you have 2 warnings messages :
 
@@ -113,11 +114,11 @@ In this sample you have 2 warnings messages :
 You could disable the warning message for unknown attribute, but AngularJS Eclipse provides the "HTML Angular Syntax Validator" which is an 
 extension of the "HTML Syntax Validator" to support Angular directives. To use this Angular validator, you must enable it and disable "HTML Syntax Validator" : 
 
-![HTMLAngularValidatorUseAngular](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorUseAngular.png)
+![HTMLAngularValidatorUseAngular](images/HTMLAngularValidatorUseAngular.png)
 
 If you revalidate you will see that directive are not marked as warning and other unknown attributes are marked as warning : 
 
-![HTMLAngularValidatorWarnUnknownAttr](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidatorWarnUnknownAttr.png)
+![HTMLAngularValidatorWarnUnknownAttr](images/HTMLAngularValidatorWarnUnknownAttr.png)
 
 ### Validation & JSP
 
@@ -129,15 +130,11 @@ At this step we have finished to configure AngularJS Eclipse, now it's time to c
 
 ## HTML Editor
 
-Open an HTML file by using **Open with/AngularJS Editor** :
-
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/OpenWithAngularJSEditor.png)
-
-If you open your HTML file without this editor, you will have not angular syntax coloration, but completion, hyperlink should working.
+Open an HTML file by using standard WTP HTML, JSP editor.
 
 Try completion on ng-app to open your module:
 
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularJSEditor.png)
+![Angular Editor](images/AngularJSEditor.png)
 
 This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki-troubleshooting) section.
 
@@ -145,7 +142,7 @@ This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki
 
 Open a javascript editor and try to open completion for angular model:
 
-![Angular Editor](https://github.com/angelozerr/angularjs-eclipse/wiki/images/JSEditor.png)
+![Angular Editor](images/JSEditor.png)
 
 This feature is managed by tern, if it doesn't work, see [Troubleshooting](#wiki-troubleshooting) section.
 
@@ -158,7 +155,7 @@ If you have checked your configuration and completion doesn't work for HTML and 
 
 ## Error log view
 
-![TernErrorLog](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernErrorLog.png)
+![TernErrorLog](images/TernErrorLog.png)
 
 ## Tern console
 
@@ -166,19 +163,19 @@ You can trace the start of node.js server and the request/response of the tern s
 
 To do that, you must active the tern console for your project:
 
-![TernConsoleProjectProperties](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleProjectProperties.png)
+![TernConsoleProjectProperties](images/TernConsoleProjectProperties.png)
 
 and open the tern console:
 
-![TernConsoleOpen](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOpen.png)
+![TernConsoleOpen](images/TernConsoleOpen.png)
 
 If you retry to execute completion for instance to use tern server, you will see the node.js command and the error in the console:
 
-![TernConsoleError](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleError.png)
+![TernConsoleError](images/TernConsoleError.png)
 
 When you will have not problem, you can see the JSON request/response of the tern server when it is use it:
 
-![TernConsoleOK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/TernConsoleOK.png)
+![TernConsoleOK](images/TernConsoleOK.png)
 
 See [Tern Console](https://github.com/angelozerr/tern.java/wiki/Tern-Console) for more information.
 
@@ -188,10 +185,10 @@ If you have again, problem, please create an issue [here](https://github.com/ang
 
 Angular Explorer View gives you the capability to display Angular elements like modules, controllers of your AngularJS application. To open it go to **Window/Show View** and select **Angular Explorer**  :
 
-![ShowViewAngularExplorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/ShowViewAngularExplorer.png)
+![ShowViewAngularExplorer](images/ShowViewAngularExplorer.png)
 
 After that you can see your modules, controllers, etc :
 
-![Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/images/AngularExplorer.png)
+![Angular Explorer](images/AngularExplorer.png)
 
-Please read [Angular Explorer](https://github.com/angelozerr/angularjs-eclipse/wiki/Angular-Explorer-View) for more information.
+Please read [Angular Explorer](Angular-Explorer-View) for more information.
