@@ -4,6 +4,13 @@ Please read [New and Noteworthy 0.6.0 of tern.java]( https://github.com/angeloze
 
 # PHP Features
 
+0.6.0 provides **AngularJS support for PHP (PDT)**. To use this support, you must : 
+
+ * [install PDT.](https://wiki.eclipse.org/PDT/Installation).
+ * [install AngularJS Eclipse]Installation-Update-Site.md() and the **AngularJS support for PHP (PDT)** :
+
+![AngularJS support for PHP](images/0.6.0/AngularJSSupportForPHPInstallation.png)  
+ 
 ## Angular Highlighting
 
 AngularJS Eclipse supports highlighting inside [PDT](https://www.eclipse.org/pdt/) PHP Editor for Angular expression and directive like HTML editor : 
@@ -23,8 +30,22 @@ To manage that it uses **org.eclipse.wst.sse.ui.semanticHighlighting** extension
 
 ## Angular Completion
 
+Like HTML, JSP editor, you benefit with Angular completion : 
+
+![Angular Completion for PHP](images/0.6.0/AngularCompletionForPHP.png)  
+
 ## Angular Hover
+
+Like HTML, JSP editor, you benefit with Angular text hover : 
+
+![AngularJS Hover for PHP](images/0.6.0/AngularHoverForPHP.png)  
 
 ## Angular Hyperlink
 
+Like HTML, JSP editor, you benefit with Angular text hover : 
+
+![AngularJS Hyperlink for PHP](images/0.6.0/AngularHyperlinkForPHP.png) 
+
 ## Angular Validation
+
+TODO implement that.
