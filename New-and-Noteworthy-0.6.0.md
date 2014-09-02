@@ -6,7 +6,7 @@ Please read [New and Noteworthy 0.6.0 of tern.java]( https://github.com/angeloze
 
 ## Angular Highlighting
 
-AngularJS Eclipse supports highlighting inside PHP for Angular expression and directive like HTML editor : 
+AngularJS Eclipse supports highlighting inside [PDT](https://www.eclipse.org/pdt/) PHP Editor for Angular expression and directive like HTML editor : 
  
 ![PHP Angular Highlighting](images/0.6.0/PHPAngularHighlighting.png)
 
