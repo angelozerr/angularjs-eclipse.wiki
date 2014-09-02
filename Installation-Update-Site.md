@@ -12,7 +12,7 @@ IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/
 
 Update site for 0.6.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.6.0-SNAPSHOT/
 
-## 0.5.0 on 01/09/2014
+## 0.5.0 on 01/09/2014 (released)
 
 Update site for 0.5.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.5.0/
 
