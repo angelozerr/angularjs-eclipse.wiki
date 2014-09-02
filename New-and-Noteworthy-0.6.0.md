@@ -1,3 +1,30 @@
 Here's a list of the most noteworthy things in the AngularJS Eclipse 0.6.0 release which will be available for download on ?. You can see [issues for 0.6.0](https://github.com/angelozerr/angularjs-eclipse/issues?q=milestone%3A0.6.0)
 
 Please read [New and Noteworthy 0.6.0 of tern.java]( https://github.com/angelozerr/tern.java/wiki/New-and-Noteworthy-0.6.0)
+
+# PHP Features
+
+## Angular Highlighting
+
+AngularJS Eclipse supports highlighting inside PHP for Angular expression and directive like HTML editor : 
+ 
+![PHP Angular Highlighting](images/0.6.0/PHPAngularHighlighting.png)
+
+To manage that it uses **org.eclipse.wst.sse.ui.semanticHighlighting** extension point. Here the extension point which manages directive highlight : 
+
+	 <extension
+	       point="org.eclipse.wst.sse.ui.semanticHighlighting">
+	    <highlighting
+	          class="org.eclipse.angularjs.ui.style.DirectiveSemanticHighlighting"
+	          target="org.eclipse.php.core.phpsource"
+	          styleStringKey="directiveName">
+	    </highlighting>
+	 </extension>
+
+## Angular Completion
+
+## Angular Hover
+
+## Angular Hyperlink
+
+## Angular Validation
