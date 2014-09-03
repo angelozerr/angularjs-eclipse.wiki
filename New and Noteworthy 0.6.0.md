@@ -42,7 +42,7 @@ Like HTML, JSP editor, you benefit with Angular text hover :
 
 ## Angular Hyperlink
 
-Like HTML, JSP editor, you benefit with Angular text hover : 
+Like HTML, JSP editor, you benefit with Angular hyperlink : 
 
 ![AngularJS Hyperlink for PHP](images/0.6.0/AngularHyperlinkForPHP.png) 
 
