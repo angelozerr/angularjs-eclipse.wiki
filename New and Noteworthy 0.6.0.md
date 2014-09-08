@@ -49,3 +49,29 @@ Like HTML, JSP editor, you benefit with Angular hyperlink :
 ## Angular Validation
 
 TODO implement that.
+
+# WTP HTML-CSS
+
+WTP HTML editor doesn't provides completion, hyperlink, hover, validation for CSS class names. That's why [WTP HTML-CSS](https://github.com/angelozerr/eclipse-wtp-htmlcss) was created and I hope one day WTP Team will accept it.
+
+AngularJS Eclipse update site gives you the capability to install [WTP HTML-CSS](https://github.com/angelozerr/eclipse-wtp-htmlcss)  : 
+
+![AngularJS Hyperlink for PHP](images/0.6.0/WTP-HTML-CSS.png)
+
+## Completion for CSS Class name
+
+Provides completion for WTP HTML editor for CSS className : 
+
+![Class completion](https://github.com/angelozerr/eclipse-wtp-htmlcss/wiki/images/ClassCompletion.png)
+
+## Hyperlink for CSS Class name
+
+Provides hyperlink for WTP HTML editor for CSS className : 
+
+![Class hyperlink](https://github.com/angelozerr/eclipse-wtp-htmlcss/wiki/images/ClassHyperlink.png)
+
+## Hover for CSS Class name
+
+Provides text hover for WTP HTML editor for CSS className : 
+
+![Class hover](https://github.com/angelozerr/eclipse-wtp-htmlcss/wiki/images/ClassHover.png)
