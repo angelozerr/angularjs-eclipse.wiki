@@ -75,7 +75,7 @@ When tern is used for completion, validation, hover, hyperlink, it must load bef
 
 ![Script paths](images/TernScriptPathsConfiguration.png)
 
-For more information, please read [Tern Script Path](https://github.com/angelozerr/tern.java/Tern-Script-Path)
+For more information, please read [Tern Script Path](https://github.com/angelozerr/tern.java/wiki/Tern-Script-Path)
 
 ### Customize Directives syntax
 
