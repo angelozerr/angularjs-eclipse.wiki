@@ -9,3 +9,7 @@ Please read [New and Noteworthy 0.7.0 of tern.java]( https://github.com/angeloze
 $*Provider is now supported. Here a screenshot with $routerProvider completion : 
 
 ![$routerProvider](images/0.7.0/TernSupportForAngularProvider.png)
+
+# Web Resources features
+
+WTP Web Resources was improved a lot because of Freeze UI problem.
