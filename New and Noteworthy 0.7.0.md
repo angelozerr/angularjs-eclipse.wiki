@@ -15,4 +15,4 @@ $*Provider is now supported. Here a screenshot with $routerProvider completion :
 
 # Web Resources features
 
-WTP Web Resources was improved a lot because of Freeze UI problem.
+WTP Web Resources was improved a lot because of Freeze UI problem. See [performance improvment](https://github.com/angelozerr/eclipse-wtp-webresources/wiki/New-and-Noteworthy-0.7.0#performance-improvment)
