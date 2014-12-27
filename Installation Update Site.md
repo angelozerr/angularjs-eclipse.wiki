@@ -17,7 +17,7 @@ See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/Ne
 
 ## 0.7.0 at 12/02/2014
 
-Update site for 0.7.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.7.0-SNAPSHOT/
+Update site for 0.7.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.7.0/
 
 See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.7.0) for more information.
 
