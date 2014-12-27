@@ -15,7 +15,7 @@ Update site for 0.8.0-SNAPSHOT is available at http://oss.opensagres.fr/angularj
 
 See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.8.0) for more information.
 
-## 0.7.0 at 12/02/2014
+## 0.7.0 at 12/02/2014 (released)
 
 Update site for 0.7.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.7.0/
 
