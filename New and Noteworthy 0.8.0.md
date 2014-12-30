@@ -6,6 +6,10 @@ Please read [New and Noteworthy 0.8.0 of tern.java]( https://github.com/angeloze
 
 ## Object Literal
 
-## Directive factory
+[ternjs](http://ternjs.net/) supports now completion for `Object Literal`. The angular tern plugin uses this feature for example for [Directive Definition Object](https://docs.angularjs.org/api/ng/service/$compile#directive-definition-object).
 
-![$JSAngularCompletionObjectLiteralForDirective](images/0.8.0/JSAngularCompletionObjectLiteralForDirective.png)
+## Directive Definition Object
+
+If you open completion inside [Directive Definition Object](https://docs.angularjs.org/api/ng/service/$compile#directive-definition-object), you will see properties of this object literal like `restrict`, `controller`, `templateUrl` : 
+
+![JSAngularCompletionObjectLiteralForDirective](images/0.8.0/JSAngularCompletionObjectLiteralForDirective.png)
