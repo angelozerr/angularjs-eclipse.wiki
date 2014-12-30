@@ -13,3 +13,9 @@ Please read [New and Noteworthy 0.8.0 of tern.java]( https://github.com/angeloze
 If you open completion inside [Directive Definition Object](https://docs.angularjs.org/api/ng/service/$compile#directive-definition-object), you will see properties of this object literal like `restrict`, `controller`, `templateUrl` : 
 
 ![JSAngularCompletionObjectLiteralForDirective](images/0.8.0/JSAngularCompletionObjectLiteralForDirective.png)
+
+## Route Object
+
+If you open completion inside [Route Object](https://docs.angularjs.org/api/ngRoute/provider/$routeProvider#when), you will see properties of this object literal like `controller`, `templateUrl` :
+
+![JSAngularCompletionObjectLiteralForRouteObject](images/0.8.0/JSAngularCompletionObjectLiteralForRouteObject.png) 
