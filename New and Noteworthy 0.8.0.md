@@ -19,3 +19,21 @@ If you open completion inside [Directive Definition Object](https://docs.angular
 If you open completion inside [Route Object](https://docs.angularjs.org/api/ngRoute/provider/$routeProvider#when), you will see properties of this object literal like `controller`, `templateUrl` :
 
 ![JSAngularCompletionObjectLiteralForRouteObject](images/0.8.0/JSAngularCompletionObjectLiteralForRouteObject.png) 
+
+## Jasmine & Protractor support
+
+# Jasmine support
+
+Add [Jasmine](http://jasmine.github.io/) support: 
+
+![Jasmine describe Completion Apply](https://github.com/angelozerr/tern.java/wiki/images/images/EclipseIDE_JasmineExpectCompletion.png)
+
+For more information, please read [Jasmine support](Tern-&-Jasmine-support)
+
+## Protractor support
+
+Add [Protractor](http://angular.github.io/protractor/#/) support: 
+ 
+![Protractor By Completion](https://github.com/angelozerr/tern.java/wiki/images/images/EclipseIDE_ProtractorByCompletion.png)
+
+For more information, please read [Protractor support](Tern-&-Protractor-support)
