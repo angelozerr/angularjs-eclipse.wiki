@@ -2,19 +2,24 @@
 
 AngularJS Eclipse provides 2 Update Site for install it :
 
- * use http://oss.opensagres.fr/angularjs-eclipse/0.7.0/ if you wish to install the last release of AngularJS Eclipse. (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
+ * use http://oss.opensagres.fr/angularjs-eclipse/0.8.0/ if you wish to install the last release of AngularJS Eclipse. (Or `http://www.nodeclipse.org/updates/anide/` composite repository supported by @Nodeclipse,
 [sources](https://github.com/Nodeclipse/www.nodeclipse.org/tree/gh-pages/updates/anide) )
- * use http://oss.opensagres.fr/angularjs-eclipse/0.8.0-SNAPSHOT/ if you wish to install the current version of AngularJS Eclipse which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
+ * use http://oss.opensagres.fr/angularjs-eclipse/0.9.0-SNAPSHOT/ if you wish to install the current version of AngularJS Eclipse which is not released. (Or similarly `http://www.nodeclipse.org/updates/anide/SNAPSHOT/`)
 
 IMPORTANT : if you had installed the http://oss.opensagres.fr/angularjs-eclipse/1.0.0-SNAPSHOT/ built in 2014, please uninstall it before installing AngularJS Eclipse,  
 otherwise Eclipse will not update AngularjS Eclipse.
 
-## 0.8.0-SNAPSHOT (snapshot)
+## 0.9.0-SNAPSHOT (snapshot)
 
-Update site for 0.8.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.8.0-SNAPSHOT/
+Update site for 0.8.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.9.0-SNAPSHOT/
+
+See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.9.0) for more information.
+
+## 0.8.0-SNAPSHOT at 01/28/2015 (released)
+
+Update site for 0.8.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.8.0/
 
 See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.8.0) for more information.
-
 ## 0.7.0 at 12/02/2014 (released)
 
 Update site for 0.7.0 is available at http://oss.opensagres.fr/angularjs-eclipse/0.7.0/
