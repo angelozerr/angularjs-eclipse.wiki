@@ -28,7 +28,7 @@ Add [Jasmine](http://jasmine.github.io/) support:
 
 ![Jasmine describe Completion Apply](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_JasmineExpectCompletion.png)
 
-For more information, please read [Jasmine support](Tern-&-Jasmine-support)
+For more information, please read [Jasmine support](https://github.com/angelozerr/tern.java/wiki/Tern-&-Jasmine-support)
 
 ## Protractor support
 
@@ -36,4 +36,4 @@ Add [Protractor](http://angular.github.io/protractor/#/) support:
  
 ![Protractor By Completion](https://github.com/angelozerr/tern.java/wiki/images/EclipseIDE_ProtractorByCompletion.png)
 
-For more information, please read [Protractor support](Tern-&-Protractor-support)
+For more information, please read [Protractor support](https://github.com/angelozerr/tern.java/wiki/Tern-&-Protractor-support)
