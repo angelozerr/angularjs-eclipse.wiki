@@ -11,7 +11,7 @@ otherwise Eclipse will not update AngularjS Eclipse.
 
 ## 0.9.0-SNAPSHOT (snapshot)
 
-Update site for 0.8.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.9.0-SNAPSHOT/
+Update site for 0.9.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.9.0-SNAPSHOT/
 
 See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.9.0) for more information.
 
