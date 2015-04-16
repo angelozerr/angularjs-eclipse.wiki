@@ -17,7 +17,7 @@ See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/Ne
 
 ## 0.9.0 at 04/16/2015 (released)
 
-Update site for 0.9.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.9.0-SNAPSHOT/
+Update site for 0.9.0-SNAPSHOT is available at http://oss.opensagres.fr/angularjs-eclipse/0.9.0/
 
 See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-0.9.0) for more information.
 
