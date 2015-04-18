@@ -3,6 +3,7 @@
     - [Getting Started](Getting-Started)
     - [Installation Update Site](Installation-Update-Site)
 - **New and Noteworthy**
+    - [0.10.0](New-and-Noteworthy-0.10.0)
     - [0.9.0](New-and-Noteworthy-0.9.0)
     - [0.8.0](New-and-Noteworthy-0.8.0)
     - [0.7.0](New-and-Noteworthy-0.7.0)
