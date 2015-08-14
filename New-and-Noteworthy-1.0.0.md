@@ -6,4 +6,8 @@ Module Dependencies was improved :
 
 ## Completion
 
+![](images/JSAngularCompletionModuleDeps.png)
+
 ## Hyperlink
+
+![](images/JSAngularHyperlinkModuleDeps.png)
