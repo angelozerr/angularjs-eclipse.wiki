@@ -2,7 +2,7 @@ Here's a list of the most noteworthy things in the 1.0.0 release which will be a
 
 # Module Dependencies
 
-Module Dependencies was improved : 
+`Module` Dependencies was improved : 
 
 ## Completion
 
@@ -11,3 +11,29 @@ Module Dependencies was improved :
 ## Hyperlink
 
 ![](images/JSAngularHyperlinkModuleDeps.png)
+
+# templateUrl
+
+Support for `templateUrl` is now available for `directive` and `$routeProvider`.
+
+## baseURL
+
+Before using `templateUrl` support, you must configure `baseURL` option for `templateUrl`. `baseURL` is the root of your web application (eg: folder which contains your `index.html` for instance):
+
+![](images/JSAngularTemplateUrlProject.png)
+
+To configure `baseURL` option, go at your project properties and `Tern / Modules`, check AngularJS and go at `Options` tab:
+
+![](images/JSAngularTemplateUrlBaseURL.png)
+
+## Completion
+
+After configuring `baseURL`, you can benefit with completion for `templateUrl`:
+
+![](images/JSAngularTemplateUrlCompletion.png)
+
+## Hyperlink
+
+After configuring `baseURL`, you can benefit with hyperlink for `templateUrl`:
+
+![](images/JSAngularTemplateUrlHyperlink.png)
