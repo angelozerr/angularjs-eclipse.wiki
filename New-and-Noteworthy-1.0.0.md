@@ -37,3 +37,23 @@ After configuring `baseURL`, you can benefit with completion for `templateUrl`:
 After configuring `baseURL`, you can benefit with hyperlink for `templateUrl`:
 
 ![](images/JSAngularTemplateUrlHyperlink.png)
+
+# Dependency Annotation
+
+[https://docs.angularjs.org/guide/di#dependency-annotation](Dependency Annotation) support was improved. It works with [Inline Array Annotation](https://docs.angularjs.org/guide/di#inline-array-annotation) and [Implicit Annotation](https://docs.angularjs.org/guide/di#implicit-annotation) both.
+
+## Completion
+
+Completion for [Inline Array Annotation](https://docs.angularjs.org/guide/di#inline-array-annotation) is available for ng and custom module:
+
+![](images/JSAngularDependencyArrayCompletion.png)
+
+Please note that completion works only if you are inside a string parameter.
+
+Completion for [Implicit Annotation](https://docs.angularjs.org/guide/di#implicit-annotation) is available for ng and custom module:
+
+![](images/JSAngularDependencyImplicitCompletion.png)
+
+Please note that completion works only if you type one character.
+
+## Hyperlink
