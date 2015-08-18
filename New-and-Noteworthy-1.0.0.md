@@ -40,7 +40,7 @@ After configuring `baseURL`, you can benefit with hyperlink for `templateUrl`:
 
 # Dependency Annotation
 
-[https://docs.angularjs.org/guide/di#dependency-annotation](Dependency Annotation) support was improved. It works with [Inline Array Annotation](https://docs.angularjs.org/guide/di#inline-array-annotation) and [Implicit Annotation](https://docs.angularjs.org/guide/di#implicit-annotation) both.
+[Dependency Annotation](https://docs.angularjs.org/guide/di#dependency-annotation) support was improved. It works with [Inline Array Annotation](https://docs.angularjs.org/guide/di#inline-array-annotation) and [Implicit Annotation](https://docs.angularjs.org/guide/di#implicit-annotation) both.
 
 ## Completion
 
