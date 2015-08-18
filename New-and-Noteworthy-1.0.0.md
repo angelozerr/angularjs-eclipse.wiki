@@ -57,3 +57,7 @@ Completion for [Implicit Annotation](https://docs.angularjs.org/guide/di#implici
 Please note that completion works only if you type one character.
 
 ## Hyperlink
+
+Completion for [Inline Array Annotation](https://docs.angularjs.org/guide/di#inline-array-annotation) is available custom module:
+
+![](images/JSAngularDependencyArrayHyperlink.png)
