@@ -1,4 +1,4 @@
-Here's a list of the most noteworthy things in the AngularJS Eclipse 0.10.0 release which is available for download on since 06/19/2015. You can see [issues for 0.10.0](https://github.com/angelozerr/angularjs-eclipse/milestones/0.10.0)
+Here's a list of the most noteworthy things in the AngularJS Eclipse 0.10.0 release which is available for download since 06/19/2015. You can see [issues for 0.10.0](https://github.com/angelozerr/angularjs-eclipse/milestones/0.10.0)
 
 This release doesn't provide new features for Angular. It is based on :
 
