@@ -8,7 +8,7 @@ Please read [New and Noteworthy 0.4.0 of tern.java]( https://github.com/angeloze
 
 See [issue 70](https://github.com/angelozerr/angularjs-eclipse/issues/70) : 
 
-![Controller as](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularControllerAs.png)
+![Controller as](images/0.4.0/HTMLAngularControllerAs.png)
 
 ## Completion/Hover Popup
 
@@ -19,29 +19,29 @@ Hover and completion uses a popup to display useful informations. This popup was
 
 Before this improvment, popup had not image and available hyperlink : 
 
-![Old Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/OldHTMLAngularHover.png)
+![Old Hover](images/0.4.0/OldHTMLAngularHover.png)
 
 Since 4.0.0, the popup is improved. Here a screenshot with text hover :
 
-![Old Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/NewHTMLAngularHover.png)
+![Old Hover](images/0.4.0/NewHTMLAngularHover.png)
 
 Here a screenshot with completion : 
 
-![New Completion](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/NewHTMLAngularCompletion.png)
+![New Completion](images/0.4.0/NewHTMLAngularCompletion.png)
 
 ## Expression Hover
 
 If you hover with your mouse an angular expression, you will see some information about the 
 JavaScript model :
 
-![Expression Hover](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHover.png)
+![Expression Hover](images/0.4.0/HTMLAngularELHover.png)
 
 ## Expression Hyperlink
 
 You can too open the JavaScript model used in an angular expression with Ctrl+Click or F3 : 
 
-![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink1.png)
+![Expression Hyperlink](images/0.4.0/HTMLAngularELHyperlink1.png)
 
 This action opens the well JavaScript file and select the JavaScript model : 
 
-![Expression Hyperlink](https://github.com/angelozerr/angularjs-eclipse/wiki/images/0.4.0/HTMLAngularELHyperlink2.png)
+![Expression Hyperlink](images/0.4.0/HTMLAngularELHyperlink2.png)

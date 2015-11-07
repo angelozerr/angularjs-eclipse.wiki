@@ -2,7 +2,7 @@
 
 Angular Explorer View gives you the capability to display Angular elements like modules, controllers of your AngularJS application : 
 
-![Angular Explorer view](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerViewOverview.png)
+![Angular Explorer view](images/HTMLAngularExplorerViewOverview.png)
 
 This view is useful for :
 
@@ -16,16 +16,16 @@ This view is useful for :
 To use Angular Explorer View, you must defines the whole JavaScripts files which must be used to load with Tern teh Angular modules, controllers. To do that
 you must configure *Script path*. Here a screenshot where script path was configured with an HTML file which defines "script" elements by using "Add File" button : 
 
-![Configure script path file](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLConfigureScriptPathFile.png)
+![Configure script path file](images/HTMLConfigureScriptPathFile.png)
 
 You can define a folder with "Add Folder" which contains the JavaScript files to load. This configuration is used when your scripts to load are not declared in script element
 (or if script/@src cannot be resolved if you use for instance JSP EL contextPath).
 
-![Configure script path folder](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLConfigureScriptPathFolder.png)
+![Configure script path folder](images/HTMLConfigureScriptPathFolder.png)
 
 ## Open "Angular Explorer" View
 
-![Open Angular Explorer view](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLOpenAngularExplorerView.png)
+![Open Angular Explorer view](images/HTMLOpenAngularExplorerView.png)
 
 # Use the Angular Explorer view?
 
@@ -33,21 +33,21 @@ You can define a folder with "Add Folder" which contains the JavaScript files to
 
 The "Go To Definition" contextual menu gives the capability to open the JS editor and select the module, controller selected (you can do that too with double click) :
 
-![Go To Definition](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerGoToDefinition.png)
+![Go To Definition](images/HTMLAngularExplorerGoToDefinition.png)
 
 ## HTML Template (Link/Unlink)
 
 No completion :
 
-![Controller Link 1](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink1.png)
+![Controller Link 1](images/HTMLAngularExplorerAndControllerLink1.png)
 
 To resolve this problem, you can link the HTML file to a controller with "Link to controller" menu action: 
 
-![Controller Link 2](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink2.png)
+![Controller Link 2](images/HTMLAngularExplorerAndControllerLink2.png)
 
 If you reopen completion, you will see completion : 
 
-![Controller Link 3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink3.png)
+![Controller Link 3](images/HTMLAngularExplorerAndControllerLink3.png)
 
 ## Actions
 

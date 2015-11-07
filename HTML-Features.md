@@ -2,7 +2,7 @@
 
 Highlight AngularJS directive and EL:
 
-![HTML Syntax Coloring](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularEditorSyntaxColoring.png)
+![HTML Syntax Coloring](images/HTMLAngularEditorSyntaxColoring.png)
 
 # Directives management
 
@@ -14,11 +14,11 @@ Please read [HTML directives](https://github.com/angelozerr/angularjs-eclipse/wi
 
 Completion for directive name : 
 
-![Completion for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionDirectiveAttrName.png)
+![Completion for directive name](images/HTMLAngularCompletionDirectiveAttrName.png)
 
 ### Hover 
 
-![Hover for directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHoverDirectiveAttrName.png)
+![Hover for directive name](images/HTMLAngularHoverDirectiveAttrName.png)
 
 ## Custom Directive
 
@@ -26,13 +26,13 @@ Completion for directive name :
 
 Completion for custom directive name : 
 
-![Completion for custom directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionCustomDirectiveAttrName.png)
+![Completion for custom directive name](images/HTMLAngularCompletionCustomDirectiveAttrName.png)
 
 ### Hyperlink
 
 Hyperlink for custom directive name : 
 
-![Hyperlink for custom directive name](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHyperlinkCustomDirectiveAttrName.png)
+![Hyperlink for custom directive name](images/HTMLAngularHyperlinkCustomDirectiveAttrName.png)
 
 # Module management
 
@@ -42,15 +42,15 @@ For module management, you need to [configure tern server](https://github.com/an
 
 Completion for modules (declared in an external JS) : 
 
-![Completion for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionModule.png)
+![Completion for module](images/HTMLAngularCompletionModule.png)
 
 ## Hover 
 
-![Hover for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHoverModule.png)
+![Hover for module](images/HTMLAngularHoverModule.png)
 
 ## Hyperlink 
 
-![Hyperlink for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHyperlinkModule.png)
+![Hyperlink for module](images/HTMLAngularHyperlinkModule.png)
 
 # Controller management
 
@@ -60,15 +60,15 @@ For controller management, you need to [configure tern server](https://github.co
 
 Completion for controllers (declared in an external JS) : 
 
-![Completion for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionController.png)
+![Completion for module](images/HTMLAngularCompletionController.png)
 
 ## Hover 
 
-![Hover for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHoverController.png)
+![Hover for module](images/HTMLAngularHoverController.png)
 
 ## Hyperlink 
 
-![Hyperlink for module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularHyperlinkController.png)
+![Hyperlink for module](images/HTMLAngularHyperlinkController.png)
 
 # Angular Expression management
 
@@ -78,26 +78,26 @@ For angular expression management, you need to [configure tern server](https://g
 
 Completion for angular expression : 
 
-![Completion for expression](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularCompletionExpressionFn.png)
+![Completion for expression](images/HTMLAngularCompletionExpressionFn.png)
 
 # Typing
 
 ## Auto close EL
 
-![Auto Close EL](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularAutoCloseEL1.png)
+![Auto Close EL](images/HTMLAngularAutoCloseEL1.png)
 
-![Auto Close EL](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularAutoCloseEL2.png)
+![Auto Close EL](images/HTMLAngularAutoCloseEL2.png)
 
 # Validation
 
 Imagine you have this valid HTML Angular file (module and controller exists) : 
 
-![Validation OK](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidationOK.png)
+![Validation OK](images/HTMLAngularValidationOK.png)
 
 If you fill ng-app with bad module, you will see this validation error : 
 
-![Validation error with module](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidationModuleNOK.png)
+![Validation error with module](images/HTMLAngularValidationModuleNOK.png)
 
 If you fill ng-app with existing module, but a controller which doesn't exists, you will see this validation error : 
 
-![Validation error with controller](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularValidationControllerNOK.png)
+![Validation error with controller](images/HTMLAngularValidationControllerNOK.png)
