@@ -48,3 +48,13 @@ To resolve this problem, you can link the HTML file to a controller with "Link t
 If you reopen completion, you will see completion : 
 
 ![Controller Link 3](https://github.com/angelozerr/angularjs-eclipse/wiki/images/HTMLAngularExplorerAndControllerLink3.png)
+
+## Actions
+
+### Sort
+
+You can sort angular elements (modules, directives, etc)
+ 
+![Angular Explorer - Sort](images/HTMLAngularExplorerSort.png)
+
+### Stop tern server
