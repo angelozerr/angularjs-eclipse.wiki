@@ -197,6 +197,6 @@ Please read [Angular Explorer](Angular-Explorer-View) for more information.
 
 You can search and open angular elements like module, controller, directives, etc with the `Open Angular Element` dialog that you can open with `Ctrl+Shift+Z` when you are editing a JavaScript or HTML file :
 
-![Open Angular Element](images/OpenAngularElement.gif]
+![Open Angular Element](images/OpenAngularElement.gif)
 
 Please read [Open Angular Element](Open-Angular-Element) for more information.
