@@ -7,3 +7,12 @@ Please read [New and Noteworthy 1.2.0 of tern.java]( https://github.com/angeloze
 You can search and open angular elements like module, controller, directives, etc with the `Open Angular Element` dialog that you can open with `Ctrl+Shift+Z` when you are editing a JavaScript or HTML file :
 
 ![Open Angular Element](images/OpenAngularElement.gif)
+
+# Angular Explorer
+
+[Angular Explorer](Angular-Explorer-View) was improved: 
+
+ * modules, controllers, etc is refreshed when you are typing.
+ * if you activate `Link Editor`, when you select a module, controller in the activated JavaScritpt Editor, it select the selected module/controller in the TreeView of the Angular Explorer. 
+
+![Angular Explorer Demo](images/AngularExplorerDemo.gif)
