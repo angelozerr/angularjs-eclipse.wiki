@@ -29,13 +29,25 @@ You can run/debug your protractor configuration file. At first you must convert 
 
 ### Run
 
+You can do `Run / Protractor`:
+
 ![Run As Protractor](images/ProtractorRunAs.png)
+
+The result of protractor is displayed in the `Eclipse Console`.
 
 ### Debug
 
 To debug a protractor configuration file, you must [install a JavaScript debugger](https://github.com/angelozerr/tern.java/wiki/Debugging-Tern.js-on-Node.js) and select in the Protractor Preferences the installed debugger. 
 
+![Protractor debugger](images/ProtractorDebuggerPreferences.png)
+
+After that you can do `Debug / Protractor`:
+
 ![Debug As Protractor](DebugAsProtractor.png)
+
+![Debug editor](ProtractorDebugEditor.png)
+
+
 
 
 
