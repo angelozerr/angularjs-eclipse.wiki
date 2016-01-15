@@ -16,3 +16,11 @@ You can search and open angular elements like module, controller, directives, et
  * if you activate `Link Editor`, when you select a module, controller in the activated JavaScritpt Editor, it select the selected module/controller in the TreeView of the Angular Explorer. 
 
 ![Angular Explorer Demo](images/AngularExplorerDemo.gif)
+
+# Run/Debug Protractor
+
+You can now Run/Debug [Protractor](https://angular.github.io/protractor/#/):
+
+![Run As Protractor](images/ProtractorRunAs.png)
+
+See [Protractor support](Protractor) for more information.
