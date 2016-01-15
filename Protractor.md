@@ -43,9 +43,11 @@ To debug a protractor configuration file, you must [install a JavaScript debugge
 
 After that you can do `Debug / Protractor`:
 
-![Debug As Protractor](DebugAsProtractor.png)
+![Debug As Protractor](images/ProtractorDebugAs.png)
 
-![Debug editor](ProtractorDebugEditor.png)
+and you can debug your protractor configuration file in your JavaScript editor:
+
+![Debug editor](images/ProtractorDebugEditor.png)
 
 
 
