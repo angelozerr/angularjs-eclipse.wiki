@@ -8,7 +8,7 @@ AngularJS Eclipse provides a support for [Protractor](https://angular.github.io/
 
  * run/debug a JavaScript protractor config file: 
 
-![Run As Protractor](RunAsProtractor.png)
+![Run As Protractor](images/ProtractorRunAs.png)
 
 ## Preferences
 
@@ -22,7 +22,7 @@ You can run/debug your protractor file.
 
 ### Run
 
-![Run As Protractor](RunAsProtractor.png)
+![Run As Protractor](images/ProtractorRunAs.png)
 
 ### Debug
 
