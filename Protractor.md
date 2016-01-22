@@ -71,7 +71,13 @@ The result of protractor is displayed in the `Eclipse Console`.
 
 ## Debug
 
-To debug a protractor configuration file, you must [install a JavaScript debugger](https://github.com/angelozerr/tern.java/wiki/Debugging-Tern.js-on-Node.js) and select in the `Protractor Preferences the installed debugger`. 
+To debug a protractor configuration file, you must choose your [JavaScript debugger](https://github.com/angelozerr/tern.java/wiki/Debugging-Tern.js-on-Node.js) and:
+
+ * install a `Tern Debugger` from the AngularJS update site which uses the chosen `JavaScript Debugger`.
+ 
+![Install Tern Debuggers](images/TernDebuggersUpdateSite.png)
+ 
+ * [install a JavaScript debugger](https://github.com/angelozerr/tern.java/wiki/Debugging-Tern.js-on-Node.js) and select in the `Protractor Preferences the installed debugger`. 
 
 ![Protractor debugger](images/ProtractorDebuggerPreferences.png)
 
@@ -85,9 +91,9 @@ and you can debug your protractor configuration file in your JavaScript editor:
 
 ## Launch Configuration
 
-You can retrieve or create Protractor Launch configuration by opening `External Tools Configuration` dialog:
+You can retrieve or create Protractor Launch configuration by opening `Run/Debug Configurations` dialog:
 
-![Open External Tools Configuration dialog](images/ProtractorLaunchConfigurationMenu.png)
+![Open Run/Debug Configuration dialog](images/ProtractorLaunchConfigurationMenu.png)
 
 You can select or create a Protractor launch:
 
