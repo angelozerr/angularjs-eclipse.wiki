@@ -12,7 +12,7 @@ Update site for 1.3.0-SNAPSHOT is available at http://oss.opensagres.fr/angularj
 
 See [New and Noteworthy](https://github.com/angelozerr/angularjs-eclipse/wiki/New-and-Noteworthy-1.3.0) for more information.
 
-## 1.2.0 at 06/16/2016 (released)
+## 1.2.0 at 16/06/2016 (released)
 
 Update site for 1.2.0 is available at http://oss.opensagres.fr/angularjs-eclipse/1.2.0/
 
